@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IceHead Studio: Política de Privacidade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #F1F0E6;
+    --paper: #FBFAF4;
+    --ink: #1E2A1D;
+    --ink-soft: #52594C;
+    --rule: #D8D6C6;
+    --river: #2F6E63;
+    --river-deep: #204B44;
+    --sun: #C08A28;
+  }
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  body{
+    margin:0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Source Sans 3", system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  a{ color: var(--river-deep); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover{ color: var(--sun); }
+  a:focus-visible, button:focus-visible, label:focus-within{
+    outline: 2px solid var(--river); outline-offset: 3px;
+  }
+
+  header{
+    padding: 3rem 1.5rem 2rem;
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper);
+  }
+  .wrap{ max-width: 680px; margin: 0 auto; }
+  .studio{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--river-deep);
+    letter-spacing: 0.01em;
+    margin: 0 0 1.1rem;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(2rem, 5vw, 2.6rem);
+    line-height: 1.12;
+    margin: 0 0 0.6rem;
+  }
+  .updated{ color: var(--ink-soft); font-size: 0.92rem; margin: 0; }
+
+  nav.lang{
+    display: flex; gap: 1.25rem; margin-top: 1.6rem;
+  }
+  nav.lang label{
+    cursor: pointer; font-size: 0.92rem; color: var(--ink-soft);
+    padding-bottom: 3px; border-bottom: 2px solid transparent;
+  }
+
+  input[name="lang"]{ position: absolute; opacity: 0; pointer-events: none; }
+  #lang-pt:checked ~ header nav.lang label[for="lang-pt"],
+  #lang-en:checked ~ header nav.lang label[for="lang-en"]{
+    color: var(--ink); border-bottom-color: var(--sun);
+  }
+  #lang-pt:checked ~ main .en{ display:none; }
+  #lang-en:checked ~ main .pt{ display:none; }
+  #lang-pt:checked ~ header .en, #lang-en:checked ~ header .pt{ display:none; }
+
+  main{ max-width: 680px; margin: 0 auto; padding: 2.5rem 1.5rem 5rem; }
+
+  section{ padding: 1.9rem 0; border-bottom: 1px solid var(--rule); }
+  section:last-of-type{ border-bottom: none; }
+
+  h2{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.35rem;
+    margin: 0 0 0.85rem;
+    color: var(--river-deep);
+  }
+  p{ margin: 0 0 0.9rem; color: var(--ink); max-width: 62ch; }
+  p:last-child{ margin-bottom: 0; }
+  ul{ margin: 0 0 0.9rem; padding-left: 1.2rem; max-width: 62ch; }
+  li{ margin-bottom: 0.45rem; }
+  strong{ color: var(--ink); }
+
+  table{ width: 100%; border-collapse: collapse; margin: 0.6rem 0 1rem; font-size: 0.95rem; }
+  th, td{ text-align: left; padding: 0.5rem 0.6rem 0.5rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th{ color: var(--ink-soft); font-weight: 600; width: 30%; }
+
+  .games{
+    display:flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.2rem 0 0.9rem;
+  }
+  .games span{
+    font-size: 0.85rem; color: var(--river-deep); background: rgba(47,110,99,0.09);
+    padding: 0.25rem 0.65rem; border-radius: 3px;
+  }
+
+  .contact{
+    background: var(--paper); border: 1px solid var(--rule); padding: 1.3rem 1.4rem; margin-top: 0.3rem;
+  }
+  .contact p{ margin: 0.3rem 0; }
+
+  footer{
+    max-width: 680px; margin: 0 auto; padding: 0 1.5rem 3rem; color: var(--ink-soft); font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+
+<input type="radio" name="lang" id="lang-pt" checked>
+<input type="radio" name="lang" id="lang-en">
+
+<header>
+  <div class="wrap">
+    <p class="studio">IceHead Studio</p>
+    <h1 class="pt">Política de Privacidade</h1>
+    <h1 class="en">Privacy Policy</h1>
+    <p class="updated pt">Última atualização: <span id="updated-pt">1 de setembro de 2026</span></p>
+    <p class="updated en">Last updated: <span id="updated-en">September 1, 2026</span></p>
+    <nav class="lang">
+      <label for="lang-pt">Português</label>
+      <label for="lang-en">English</label>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="pt">
+  <p>Esta política se aplica aos jogos publicados pela <strong>IceHead Studio</strong>, incluindo:</p>
+  <div class="games">
+    <span>NiceRats</span><span>A Clareira</span><span>Cats &amp; Tombs</span><span>Cururu</span>
+  </div>
+  <p>Nem todo jogo usa todos os recursos descritos aqui: cada ficha do jogo na loja indica se ele contém anúncios e/ou ranking online. Esta política cobre o que pode ser coletado quando esses recursos estão presentes.</p>
+</section>
+<section class="en">
+  <p>This policy applies to games published by <strong>IceHead Studio</strong>, including:</p>
+  <div class="games">
+    <span>NiceRats</span><span>A Clareira</span><span>Cats &amp; Tombs</span><span>Cururu</span>
+  </div>
+  <p>Not every game uses every feature described here: each game's store listing indicates whether it contains ads and/or an online leaderboard. This policy covers what may be collected when those features are present.</p>
+</section>
+
+<section class="pt">
+  <h2>O que coletamos</h2>
+  <table>
+    <tr><th>Ranking online</th><td>Nome escolhido por você (ou nome da sua conta, se o login for feito por um serviço de jogos), país aproximado (região configurada no aparelho, não localização real), pontuação da partida e itens/cartas usados na run.</td></tr>
+    <tr><th>Anúncios</th><td>Identificador de publicidade do dispositivo e dados técnicos usados pelo Google AdMob para exibir e medir anúncios recompensados.</td></tr>
+    <tr><th>Salvamento local</th><td>Progresso, configurações e idioma ficam salvos no próprio aparelho e não são enviados a nós.</td></tr>
+  </table>
+  <p>Não pedimos acesso a contatos, câmera, localização precisa ou arquivos pessoais em nenhum dos nossos jogos.</p>
+</section>
+<section class="en">
+  <h2>What we collect</h2>
+  <table>
+    <tr><th>Online leaderboard</th><td>The name you choose (or your account name, if sign-in is handled by a games service), an approximate country (your device's region setting, not real location), your run's score, and the items/cards used in that run.</td></tr>
+    <tr><th>Ads</th><td>Your device's advertising identifier and technical data used by Google AdMob to serve and measure rewarded ads.</td></tr>
+    <tr><th>Local save data</th><td>Progress, settings, and language are saved on your own device and are not sent to us.</td></tr>
+  </table>
+  <p>None of our games request access to contacts, camera, precise location, or personal files.</p>
+</section>
+
+<section class="pt">
+  <h2>Como usamos</h2>
+  <ul>
+    <li>Exibir o ranking online e sua posição nele.</li>
+    <li>Mostrar anúncios recompensados e medir seu desempenho.</li>
+    <li>Diagnosticar falhas e melhorar a estabilidade do jogo.</li>
+  </ul>
+  <p>Não vendemos dados pessoais nem os usamos para fins fora do que está descrito aqui.</p>
+</section>
+<section class="en">
+  <h2>How we use it</h2>
+  <ul>
+    <li>Display the online leaderboard and your position on it.</li>
+    <li>Show rewarded ads and measure their performance.</li>
+    <li>Diagnose crashes and improve game stability.</li>
+  </ul>
+  <p>We don't sell personal data or use it for anything beyond what's described here.</p>
+</section>
+
+<section class="pt">
+  <h2>Serviços de terceiros</h2>
+  <p><strong>Google AdMob</strong>: exibição e medição de anúncios. Sujeito à <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidade do Google</a>.</p>
+  <p><strong>Serviço de ranking online</strong>: atualmente processado por um provedor de leaderboard de terceiros; podemos migrar esse serviço para o Google Play Games Services em uma atualização futura. Em ambos os casos, apenas nome, país, pontuação e itens da run são compartilhados, nunca dados de contato ou identificação pessoal além do nome escolhido.</p>
+</section>
+<section class="en">
+  <h2>Third-party services</h2>
+  <p><strong>Google AdMob</strong>: ad serving and measurement. Subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</p>
+  <p><strong>Online leaderboard service</strong>: currently handled by a third-party leaderboard provider; we may migrate this to Google Play Games Services in a future update. In either case, only your name, country, score, and run items are shared, never contact details or personal identifiers beyond the name you chose.</p>
+</section>
+
+<section class="pt">
+  <h2>Crianças</h2>
+  <p>Nossos jogos não são direcionados especificamente a crianças menores de 13 anos e não coletamos, com conhecimento, dados pessoais dessa faixa etária além do que é necessário para o funcionamento básico do jogo (como um nome de ranking escolhido pelo próprio jogador).</p>
+</section>
+<section class="en">
+  <h2>Children</h2>
+  <p>Our games are not specifically directed at children under 13, and we do not knowingly collect personal data from this age group beyond what's needed for basic gameplay (such as a leaderboard name chosen by the player).</p>
+</section>
+
+<section class="pt">
+  <h2>Seus direitos e exclusão de dados</h2>
+  <p>Se você é residente do Brasil, seus dados são tratados conforme a <strong>LGPD</strong>; se está na União Europeia, conforme o <strong>GDPR</strong>. Em ambos os casos, você pode solicitar acesso, correção ou exclusão dos dados vinculados ao seu nome de ranking a qualquer momento, inclusive se não lembrar exatamente qual jogo enviou o dado.</p>
+  <div class="contact">
+    <p class="pt"><strong>Contato para questões de privacidade:</strong></p>
+    <p><a href="mailto:studioicehead@gmail.com">studioicehead@gmail.com</a></p>
+    <p><a href="https://www.instagram.com/iceheadst/" target="_blank" rel="noopener">instagram.com/iceheadst</a></p>
+  </div>
+</section>
+<section class="en">
+  <h2>Your rights &amp; deletion requests</h2>
+  <p>If you're based in Brazil, your data is handled under <strong>LGPD</strong>; if you're in the European Union, under <strong>GDPR</strong>. Either way, you can request access, correction, or deletion of any data tied to your leaderboard name at any time, even if you don't remember exactly which game submitted it.</p>
+  <div class="contact">
+    <p class="en"><strong>Privacy contact:</strong></p>
+    <p><a href="mailto:studioicehead@gmail.com">studioicehead@gmail.com</a></p>
+    <p><a href="https://www.instagram.com/iceheadst/" target="_blank" rel="noopener">instagram.com/iceheadst</a></p>
+  </div>
+</section>
+
+<section class="pt">
+  <h2>Segurança e retenção</h2>
+  <p>Dados de ranking são mantidos enquanto o serviço estiver ativo e são removidos mediante solicitação. Não guardamos histórico de anúncios além do necessário para relatórios agregados do AdMob.</p>
+</section>
+<section class="en">
+  <h2>Security &amp; retention</h2>
+  <p>Leaderboard data is kept for as long as the service is active and is removed upon request. We don't retain ad history beyond what's needed for AdMob's aggregate reporting.</p>
+</section>
+
+<section class="pt">
+  <h2>Mudanças nesta política</h2>
+  <p>Podemos atualizar este texto conforme adicionamos recursos ou trocamos provedores. A data no topo da página sempre reflete a versão mais recente.</p>
+</section>
+<section class="en">
+  <h2>Changes to this policy</h2>
+  <p>We may update this text as we add features or change providers. The date at the top of the page always reflects the most recent version.</p>
+</section>
+
+</main>
+
+<footer>
+  <p class="pt">IceHead Studio, Manaus, Amazonas, Brasil</p>
+  <p class="en">IceHead Studio, Manaus, Amazonas, Brazil</p>
+</footer>
+
+<script>
+  // Data real da última revisão do texto (não muda sozinha — edite aqui
+  // quando o conteúdo da política for atualizado de verdade).
+  var LAST_UPDATED = new Date(2026, 8, 1); // mês 0-indexado: 8 = setembro
+
+  try {
+    var visitorLocale = navigator.language || 'pt-BR';
+    var formatted = new Intl.DateTimeFormat(visitorLocale, { dateStyle: 'long' }).format(LAST_UPDATED);
+    var ptEl = document.getElementById('updated-pt');
+    var enEl = document.getElementById('updated-en');
+    if (ptEl) ptEl.textContent = formatted;
+    if (enEl) enEl.textContent = formatted;
+  } catch (e) {
+    // Sem suporte a Intl: mantém o texto fixo já escrito no HTML.
+  }
+</script>
+</body>
+</html>
