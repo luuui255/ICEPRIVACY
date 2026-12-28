@@ -73,6 +73,7 @@
   #lang-pt:checked ~ main .en{ display:none; }
   #lang-en:checked ~ main .pt{ display:none; }
   #lang-pt:checked ~ header .en, #lang-en:checked ~ header .pt{ display:none; }
+  #lang-pt:checked ~ footer .en, #lang-en:checked ~ footer .pt{ display:none; }
 
   main{ max-width: 680px; margin: 0 auto; padding: 2.5rem 1.5rem 5rem; }
 
@@ -124,8 +125,8 @@
     <p class="studio">IceHead Studio</p>
     <h1 class="pt">Política de Privacidade</h1>
     <h1 class="en">Privacy Policy</h1>
-    <p class="updated pt">Última atualização: <span id="updated-pt">3 de setembro de 2026</span></p>
-    <p class="updated en">Last updated: <span id="updated-en">September 3, 2026</span></p>
+    <p class="updated pt">Última atualização: <span id="updated-pt">28 de dezembro de 2026</span></p>
+    <p class="updated en">Last updated: <span id="updated-en">December 28, 2026</span></p>
     <nav class="lang">
       <label for="lang-pt">Português</label>
       <label for="lang-en">English</label>
@@ -140,23 +141,26 @@
   <div class="games">
     <span>NiceRats</span><span>A Clareira</span><span>Cats &amp; Tombs</span><span>Cururu</span>
   </div>
-  <p>Nem todo jogo usa todos os recursos descritos aqui: cada ficha do jogo na loja indica se ele contém anúncios e/ou ranking online. Esta política cobre o que pode ser coletado quando esses recursos estão presentes.</p>
+  <p>Nem todo jogo usa todos os recursos descritos aqui: cada ficha do jogo na loja indica se ele contém anúncios e/ou ranking online. Esta política cobre o que pode ser coletado quando esses recursos estão presentes. O <strong>NiceRats para Android</strong> também usa o Google Play Games, e os trechos sobre ele se aplicam a esse jogo.</p>
 </section>
 <section class="en">
   <p>This policy applies to games published by <strong>IceHead Studio</strong>, including:</p>
   <div class="games">
     <span>NiceRats</span><span>A Clareira</span><span>Cats &amp; Tombs</span><span>Cururu</span>
   </div>
-  <p>Not every game uses every feature described here: each game's store listing indicates whether it contains ads and/or an online leaderboard. This policy covers what may be collected when those features are present.</p>
+  <p>Not every game uses every feature described here: each game's store listing indicates whether it contains ads and/or an online leaderboard. This policy covers what may be collected when those features are present. <strong>NiceRats for Android</strong> also uses Google Play Games, and the parts about it apply to that game.</p>
 </section>
 
 <section class="pt">
   <h2>O que coletamos</h2>
   <table>
     <tr><th>Sessão do ranking</th><td>Ao iniciar os recursos online, o GamDato pode criar um identificador pseudônimo de jogador e identificadores temporários de sessão. O identificador, o nome e uma credencial técnica ficam salvos de forma protegida no aparelho para reconhecer o mesmo jogador em acessos futuros.</td></tr>
-    <tr><th>Resultado no ranking</th><td>Quando você envia um resultado, são enviados o nome escolhido, o país aproximado com base na região configurada no aparelho (não GPS nem localização precisa), a pontuação e a build da partida.</td></tr>
+    <tr><th>Resultado no ranking</th><td>Quando você envia um resultado, são enviados o nome escolhido, o país aproximado com base na região configurada no aparelho (não GPS nem localização precisa), a pontuação e a build da partida. No NiceRats com o Play Games conectado, o envio é automático (veja “Ranking global com Play Games”).</td></tr>
+    <tr><th>Conta do Play Games (NiceRats, Android)</th><td>Se o Google Play Games estiver ativo no aparelho, o jogo pode conectar sua conta automaticamente ao abrir. Ele lê o identificador de jogador e o nome do seu perfil, e não recebe sua senha do Google. Envia ao Google suas conquistas e sua melhor pontuação, acompanhada do país aproximado, do rato usado e de algumas cartas da partida.</td></tr>
+    <tr><th>Ranking global com Play Games (NiceRats, Android)</th><td>Com a conta conectada, o jogo envia automaticamente ao GamDato um nome criado a partir do seu nome do Play Games (sem acentos nem símbolos, seguido de um código curto derivado do identificador de jogador). Se você já tiver um recorde, ele vai junto, com o país aproximado e, quando houver, a build. O nome e a pontuação aparecem para outros jogadores no ranking global. As opções de visibilidade do Play Games não controlam esse ranking.</td></tr>
     <tr><th>Anúncios</th><td>O Google AdMob pode coletar endereço IP, interações com o aplicativo e com anúncios, informações de diagnóstico e identificadores do dispositivo ou da conta, incluindo o identificador de publicidade quando disponível. Esses dados são usados para exibição e medição de anúncios, análise e prevenção de fraude.</td></tr>
-    <tr><th>Salvamento local</th><td>Progresso, configurações, idioma e preferências de volume ficam salvos no próprio aparelho. Esses dados de progresso não são enviados à IceHead Studio.</td></tr>
+    <tr><th>Salvamento local</th><td>Progresso, configurações, idioma e preferências de volume ficam salvos no próprio aparelho. Esses dados de progresso não são enviados à IceHead Studio. No NiceRats com o Play Games, uma cópia do progresso também vai para sua conta Google (veja “Salvamento na nuvem”).</td></tr>
+    <tr><th>Salvamento na nuvem (NiceRats, Android)</th><td>Com a conta conectada, os Jogos salvos do Play Games guardam na sua conta Google uma cópia do progresso: recorde, ratos desbloqueados, saldo e totais da moeda do jogo, códigos promocionais resgatados e a data do salvamento. Isso permite recuperar o progresso em outro aparelho. A IceHead Studio não recebe essa cópia.</td></tr>
   </table>
   <p>Não pedimos acesso a contatos, câmera, localização precisa ou arquivos pessoais em nenhum dos nossos jogos.</p>
 </section>
@@ -164,9 +168,12 @@
   <h2>What we collect</h2>
   <table>
     <tr><th>Leaderboard session</th><td>When online features start, GamDato may create a pseudonymous player identifier and temporary session identifiers. The identifier, player name, and a technical credential are stored securely on the device so the same player can be recognized in future sessions.</td></tr>
-    <tr><th>Leaderboard result</th><td>When you submit a result, the chosen name, an approximate country based on the device's region setting (not GPS or precise location), the score, and the run build are sent.</td></tr>
+    <tr><th>Leaderboard result</th><td>When you submit a result, the chosen name, an approximate country based on the device's region setting (not GPS or precise location), the score, and the run build are sent. In NiceRats with Play Games connected, this happens automatically (see “Global leaderboard with Play Games”).</td></tr>
+    <tr><th>Play Games account (NiceRats, Android)</th><td>If Google Play Games is active on the device, the game may connect your account automatically when it opens. It reads your player ID and profile name, and does not receive your Google password. It sends Google your achievements and your best score, together with your approximate country, the rat used, and some of the run's cards.</td></tr>
+    <tr><th>Global leaderboard with Play Games (NiceRats, Android)</th><td>With the account connected, the game automatically sends GamDato a name made from your Play Games name (without accents or symbols, followed by a short code derived from your player ID). If you already have a best score, it is sent too, with your approximate country and, when available, the run build. Other players can see the name and score on the global leaderboard. Play Games visibility settings do not control that leaderboard.</td></tr>
     <tr><th>Ads</th><td>Google AdMob may collect the IP address, app and ad interactions, diagnostic information, and device or account identifiers, including the advertising identifier when available. This data is used for ad serving and measurement, analytics, and fraud prevention.</td></tr>
-    <tr><th>Local save data</th><td>Progress, settings, language, and volume preferences are stored on the device. This progress data is not sent to IceHead Studio.</td></tr>
+    <tr><th>Local save data</th><td>Progress, settings, language, and volume preferences are stored on the device. This progress data is not sent to IceHead Studio. In NiceRats with Play Games, a copy of your progress also goes to your Google account (see “Cloud save”).</td></tr>
+    <tr><th>Cloud save (NiceRats, Android)</th><td>With the account connected, Play Games Saved Games keeps a copy of your progress in your Google account: best score, unlocked rats, game currency balance and totals, redeemed promo codes, and the save date. This lets you recover your progress on another device. IceHead Studio does not receive this copy.</td></tr>
   </table>
   <p>None of our games request access to contacts, camera, precise location, or personal files.</p>
 </section>
@@ -176,6 +183,7 @@
   <ul>
     <li>Criar e manter a sessão técnica necessária para o ranking online.</li>
     <li>Exibir o ranking online, sua posição e a build enviada.</li>
+    <li>Conectar sua conta do Play Games, registrar conquistas e pontuações e sincronizar o progresso entre aparelhos (NiceRats, Android).</li>
     <li>Mostrar anúncios recompensados e medir seu desempenho.</li>
     <li>Detectar fraude, diagnosticar falhas e melhorar a estabilidade do jogo e dos serviços integrados.</li>
   </ul>
@@ -186,6 +194,7 @@
   <ul>
     <li>Create and maintain the technical session required by the online leaderboard.</li>
     <li>Display the online leaderboard, your position, and the submitted build.</li>
+    <li>Connect your Play Games account, record achievements and scores, and sync progress between devices (NiceRats, Android).</li>
     <li>Show rewarded ads and measure their performance.</li>
     <li>Detect fraud, diagnose failures, and improve the stability of the game and integrated services.</li>
   </ul>
@@ -195,13 +204,15 @@
 <section class="pt">
   <h2>Serviços de terceiros</h2>
   <p><strong>Google AdMob</strong>: exibição e medição de anúncios, análise e prevenção de fraude. O tratamento feito pelo Google segue a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
-  <p><strong>GamDato</strong>: criação da sessão pseudônima do jogador e processamento do ranking online. O serviço recebe os identificadores técnicos necessários à sessão e, quando um resultado é enviado, o nome escolhido, país aproximado, pontuação e build da partida.</p>
+  <p><strong>Google Play Games Services</strong> (NiceRats, Android): login, conquistas, ranking do Google e salvamento na nuvem. O tratamento feito pelo Google segue a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>, e a visibilidade do seu perfil e das pontuações nesse ranking segue as configurações do Play Games.</p>
+  <p><strong>GamDato</strong>: criação da sessão pseudônima do jogador e processamento do ranking online. O serviço recebe os identificadores técnicos necessários à sessão e, quando um resultado é enviado, o nome escolhido (ou o nome derivado do Play Games), país aproximado, pontuação e build da partida.</p>
   <p>Se o provedor do ranking mudar no futuro, esta política e a ficha do jogo serão atualizadas antes de o novo tratamento entrar em vigor.</p>
 </section>
 <section class="en">
   <h2>Third-party services</h2>
   <p><strong>Google AdMob</strong>: ad serving and measurement, analytics, and fraud prevention. Google's processing is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
-  <p><strong>GamDato</strong>: creation of the pseudonymous player session and processing of the online leaderboard. The service receives the technical identifiers required for the session and, when a result is submitted, the chosen name, approximate country, score, and run build.</p>
+  <p><strong>Google Play Games Services</strong> (NiceRats, Android): sign-in, achievements, Google's leaderboard, and cloud save. Google's processing is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>, and the visibility of your profile and scores on that leaderboard follows your Play Games settings.</p>
+  <p><strong>GamDato</strong>: creation of the pseudonymous player session and processing of the online leaderboard. The service receives the technical identifiers required for the session and, when a result is submitted, the chosen name (or the name derived from Play Games), approximate country, score, and run build.</p>
   <p>If the leaderboard provider changes in the future, this policy and the game's store listing will be updated before the new processing takes effect.</p>
 </section>
 
@@ -228,7 +239,8 @@
 <section class="pt">
   <h2>Seus direitos e exclusão de dados</h2>
   <p>Se você é residente do Brasil, seus dados são tratados conforme a <strong>LGPD</strong>; se está na União Europeia, conforme o <strong>GDPR</strong>. Você pode solicitar acesso, correção ou exclusão dos dados vinculados ao ranking a qualquer momento.</p>
-  <p>Para localizar o registro, informe no pedido o jogo, o nome usado no ranking e, se possível, a pontuação e a data aproximada do envio. Solicitaremos somente informações adicionais necessárias para confirmar e localizar o registro. Quando o dado estiver sob processamento de um provedor, encaminharemos a solicitação a ele e confirmaremos a conclusão por e-mail.</p>
+  <p>Os dados do Play Games (conquistas, pontuações e salvamento na nuvem) ficam na sua conta Google mesmo depois de desinstalar o jogo, e você pode gerenciá-los ou apagá-los nas configurações do Google Play Games e da sua conta Google. Apagar lá não remove o registro do ranking GamDato: para isso, use o contato abaixo. Se você continuar jogando com o Play Games conectado, o jogo pode criar esse registro de novo.</p>
+  <p>Para localizar o registro, informe no pedido o jogo, o nome usado no ranking (no NiceRats com Play Games, o nome do seu perfil) e, se possível, a pontuação e a data aproximada do envio. Solicitaremos somente informações adicionais necessárias para confirmar e localizar o registro. Quando o dado estiver sob processamento de um provedor, encaminharemos a solicitação a ele e confirmaremos a conclusão por e-mail.</p>
   <div class="contact">
     <p class="pt"><strong>Contato para questões de privacidade:</strong></p>
     <p><a href="mailto:studioicehead@gmail.com">studioicehead@gmail.com</a></p>
@@ -238,7 +250,8 @@
 <section class="en">
   <h2>Your rights &amp; deletion requests</h2>
   <p>If you're based in Brazil, your data is handled under <strong>LGPD</strong>; if you're in the European Union, under <strong>GDPR</strong>. You can request access, correction, or deletion of data associated with the leaderboard at any time.</p>
-  <p>To help us locate the record, include the game, the leaderboard name, and, if possible, the score and approximate submission date. We will request only the additional information needed to confirm and locate the record. When the data is processed by a provider, we will forward the request to that provider and confirm completion by email.</p>
+  <p>Play Games data (achievements, scores, and cloud save) stays in your Google account even after you uninstall the game, and you can manage or delete it in your Google Play Games and Google account settings. Deleting it there does not remove the GamDato leaderboard record; use the contact below for that. If you keep playing with Play Games connected, the game may create that record again.</p>
+  <p>To help us locate the record, include the game, the leaderboard name (in NiceRats with Play Games, your profile name), and, if possible, the score and approximate submission date. We will request only the additional information needed to confirm and locate the record. When the data is processed by a provider, we will forward the request to that provider and confirm completion by email.</p>
   <div class="contact">
     <p class="en"><strong>Privacy contact:</strong></p>
     <p><a href="mailto:studioicehead@gmail.com">studioicehead@gmail.com</a></p>
@@ -248,12 +261,12 @@
 
 <section class="pt">
   <h2>Segurança e retenção</h2>
-  <p>Os dados do ranking e o perfil pseudônimo associado são mantidos enquanto o serviço estiver ativo ou até uma solicitação válida de exclusão. Identificadores temporários de sessão expiram conforme as regras técnicas do serviço. O arquivo local de identificação do ranking permanece no aparelho até que os dados do aplicativo sejam apagados ou o jogo seja desinstalado.</p>
+  <p>Os dados do ranking e o perfil pseudônimo associado são mantidos enquanto o serviço estiver ativo ou até uma solicitação válida de exclusão. Identificadores temporários de sessão expiram conforme as regras técnicas do serviço. O arquivo local de identificação do ranking permanece no aparelho até que os dados do aplicativo sejam apagados ou o jogo seja desinstalado. Os dados guardados pelo Play Games ficam na sua conta Google até você apagá-los ou conforme as regras do Google.</p>
   <p>As comunicações com GamDato e Google usam HTTPS. A IceHead Studio não recebe um histórico individual de anúncios; os dados de publicidade são processados e retidos pelo Google conforme as políticas e configurações do AdMob.</p>
 </section>
 <section class="en">
   <h2>Security &amp; retention</h2>
-  <p>Leaderboard data and the associated pseudonymous profile are retained while the service is active or until a valid deletion request is completed. Temporary session identifiers expire according to the service's technical rules. The local leaderboard identification file remains on the device until the app data is cleared or the game is uninstalled.</p>
+  <p>Leaderboard data and the associated pseudonymous profile are retained while the service is active or until a valid deletion request is completed. Temporary session identifiers expire according to the service's technical rules. The local leaderboard identification file remains on the device until the app data is cleared or the game is uninstalled. Data kept by Play Games stays in your Google account until you delete it or according to Google's rules.</p>
   <p>Communications with GamDato and Google use HTTPS. IceHead Studio does not receive an individual ad history; advertising data is processed and retained by Google according to AdMob policies and settings.</p>
 </section>
 
@@ -276,7 +289,7 @@
 <script>
   // Data real da última revisão do texto (não muda sozinha — edite aqui
   // quando o conteúdo da política for atualizado de verdade).
-  var LAST_UPDATED = new Date(2026, 8, 3); // mês 0-indexado: 8 = setembro
+  var LAST_UPDATED = new Date(2026, 11, 28); // mês 0-indexado: 11 = dezembro
 
   try {
     var ptEl = document.getElementById('updated-pt');
